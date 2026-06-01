@@ -1,0 +1,51 @@
+{
+  "intercambioCreditos": {
+    "institucionOrigen": "Fundapec",
+    "institucionDestino": "UNAPEC",
+    "fechaTransaccion": "2026-06-01T16:38:19Z",
+    "estudiantes": [
+      {
+        "matricula": "A00115699",
+        "cedula": "402-1234567-8",
+        "nombres": "Pepito",
+        "apellidos": "Montero Almonte",
+        "credito": {
+          "numeroPrestamo": "FDP-2026-0899",
+          "montoAprobado": 150000.0,
+          "montoDesembolsado": 50000.0,
+          "moneda": "DOP",
+          "periodoAcademico": "2026-C2",
+          "estadoCredito": "Activo"
+        }
+      },
+      {
+        "matricula": "A00223456",
+        "cedula": "402-2345678-9",
+        "nombres": "Devorah",
+        "apellidos": "Perez Gomez",
+        "credito": {
+          "numeroPrestamo": "FDP-2026-0900",
+          "montoAprobado": 120000.0,
+          "montoDesembolsado": 120000.0,
+          "moneda": "DOP",
+          "periodoAcademico": "2026-C2",
+          "estadoCredito": "Activo"
+        }
+      },
+      {
+        "matricula": "A00334567",
+        "cedula": "402-3456789-0",
+        "nombres": "ThurealCarlos",
+        "apellidos": "Ramirez Diaz",
+        "credito": {
+          "numeroPrestamo": "FDP-2026-0901",
+          "montoAprobado": 180000.0,
+          "montoDesembolsado": 90000.0,
+          "moneda": "DOP",
+          "periodoAcademico": "2026-C2",
+          "estadoCredito": "Activo"
+        }
+      }
+    ]
+  }
+}
